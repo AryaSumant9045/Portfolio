@@ -14,42 +14,60 @@ const inter = Inter({
   display: "swap",
 });
 
-const siteUrl = "https://sumant-saini.vercel.app";
+const siteUrl = "https://aryasumant9045.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Sumant Saini — Data Science & AI @ IIT Guwahati",
-    template: "%s · Sumant Saini",
+    default: "Arya Sumant | IIT Guwahati — AI & Data Science",
+    template: "%s | Arya Sumant",
   },
   description:
-    "Portfolio of Sumant Saini — Data Science & AI undergraduate at IIT Guwahati building retrieval-augmented systems, deep learning models, and full-stack ML products.",
+    "Official portfolio of Arya Sumant, Data Science and Artificial Intelligence student at IIT Guwahati. Explore projects in Generative AI, RAG, machine learning, deep learning, robotics, and full-stack development.",
   keywords: [
-    "Sumant Saini",
-    "Data Science",
+    "Arya Sumant",
+    "Arya Sumant IIT Guwahati",
+    "Arya Sumant Portfolio",
+    "IIT Guwahati Data Science and AI",
     "Artificial Intelligence",
-    "IIT Guwahati",
-    "RAG",
     "Machine Learning",
+    "Generative AI",
+    "RAG Developer",
+    "Full-Stack AI Developer",
     "Deep Learning",
-    "Portfolio",
+    "Robotics",
   ],
-  authors: [{ name: "Sumant Saini" }],
+  authors: [{ name: "Arya Sumant" }],
+  creator: "Arya Sumant",
+  alternates: {
+    canonical: siteUrl,
+  },
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Sumant Saini — Data Science & AI @ IIT Guwahati",
+    title: "Arya Sumant | IIT Guwahati — AI & Data Science Portfolio",
     description:
-      "Retrieval-augmented systems, deep learning models, and full-stack ML products by Sumant Saini.",
-    siteName: "Sumant Saini",
+      "Explore AI, machine learning, RAG, robotics, and full-stack projects by Arya Sumant, a Data Science and AI student at IIT Guwahati.",
+    siteName: "Arya Sumant Portfolio",
+    locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sumant Saini — Data Science & AI @ IIT Guwahati",
+    title: "Arya Sumant | IIT Guwahati — AI & Data Science Portfolio",
     description:
-      "Retrieval-augmented systems, deep learning models, and full-stack ML products by Sumant Saini.",
+      "Explore AI, machine learning, RAG, robotics, and full-stack projects by Arya Sumant.",
   },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
 };
 
 export const viewport: Viewport = {
