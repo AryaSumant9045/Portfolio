@@ -4,9 +4,9 @@
  */
 
 export const profile = {
-  name: "Sumant Saini",
-  firstName: "Sumant",
-  lastName: "Saini",
+  name: "Arya Sumant",
+  firstName: "Arya",
+  lastName: "Sumant",
   title: "Data Science & AI @ IIT Guwahati",
   institution: "Indian Institute of Technology Guwahati",
   programme: "BSc (Hons) — Data Science & Artificial Intelligence",
