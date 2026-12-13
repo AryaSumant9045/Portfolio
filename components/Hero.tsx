@@ -54,17 +54,19 @@ export default function Hero() {
               </span>
             </motion.div>
 
-            <h1 className="mt-8 font-display text-[clamp(3.1rem,9.2vw,6.6rem)] font-bold leading-[0.93] tracking-[-0.045em]">
-              <span className="block overflow-hidden pb-[0.06em]">
-                <motion.span variants={lineUp} className="gradient-text block">
-                  {profile.firstName}
-                </motion.span>
-              </span>
-              <span className="block overflow-hidden pb-[0.06em]">
-                <motion.span variants={lineUp} className="gradient-text-accent block">
-                  {profile.lastName}
-                </motion.span>
-              </span>
+            <h1 className="mt-8 flex flex-nowrap items-baseline gap-[0.2em] whitespace-nowrap font-display text-[clamp(2.5rem,8vw,6.6rem)] font-bold leading-[1.08] tracking-[-0.055em]">
+              <motion.span
+                variants={lineUp}
+                className="gradient-text inline-block pb-[0.08em] drop-shadow-[0_0_22px_rgba(125,150,255,0.42)]"
+              >
+                {profile.firstName}
+              </motion.span>
+              <motion.span
+                variants={lineUp}
+                className="gradient-text-accent inline-block pb-[0.08em] drop-shadow-[0_0_22px_rgba(45,220,255,0.38)]"
+              >
+                {profile.lastName}
+              </motion.span>
             </h1>
 
             <motion.div variants={fadeUp} className="mt-8 flex items-center gap-4">
