@@ -70,7 +70,7 @@ export default function Navbar() {
               <span className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/45 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
             </span>
             <span className="hidden font-display text-[15px] font-semibold tracking-[-0.01em] text-ink sm:block">
-              Arya Sumant
+              Arye Sumant
             </span>
           </a>
 
