@@ -4,8 +4,8 @@
  */
 
 export const profile = {
-  name: "Arya Sumant",
-  firstName: "Arya",
+  name: "Arye Sumant",
+  firstName: "Arye",
   lastName: "Sumant",
   title: "Data Science & AI @ IIT Guwahati",
   institution: "Indian Institute of Technology Guwahati",
@@ -124,7 +124,7 @@ export const projects: Project[] = [
     stack: "Python · Whisper · FFmpeg · Vector retrieval · Streamlit",
     accent: "brand",
     links: [
-      { label: "GitHub", href: "https://github.com/AryaSumant9045" },
+      { label: "GitHub", href: "https://github.com/AryeSumant9045" },
       { label: "Live demo", href: "#projects" },
     ],
   },
@@ -147,7 +147,7 @@ export const projects: Project[] = [
     stack: "Python · PyTorch · FastAPI · Model versioning",
     accent: "aqua",
     links: [
-      { label: "GitHub", href: "https://github.com/AryaSumant9045" },
+      { label: "GitHub", href: "https://github.com/AryeSumant9045" },
       { label: "API docs", href: "#projects" },
     ],
   },
@@ -170,7 +170,7 @@ export const projects: Project[] = [
     stack: "Python · scikit-learn · Pandas · Streamlit",
     accent: "brand",
     links: [
-      { label: "GitHub", href: "https://github.com/AryaSumant9045" },
+      { label: "GitHub", href: "https://github.com/AryeSumant9045" },
       { label: "Live demo", href: "#projects" },
     ],
   },
@@ -193,7 +193,7 @@ export const projects: Project[] = [
     stack: "Next.js · TypeScript · GitHub OAuth · Razorpay",
     accent: "aqua",
     links: [
-      { label: "GitHub", href: "https://github.com/AryaSumant9045" },
+      { label: "GitHub", href: "https://github.com/AryeSumant9045" },
       { label: "Live site", href: "#projects" },
     ],
   },
@@ -217,7 +217,7 @@ export const projects: Project[] = [
     stack: "Python · Broker API · Strategy engine · Monitoring",
     accent: "brand",
     links: [
-      { label: "GitHub", href: "https://github.com/AryaSumant9045" },
+      { label: "GitHub", href: "https://github.com/AryeSumant9045" },
       { label: "Write-up", href: "#projects" },
     ],
   },
@@ -241,7 +241,7 @@ export const projects: Project[] = [
     stack: "Next.js · Python · Real-time pipeline · LLM agent",
     accent: "aqua",
     links: [
-      { label: "GitHub", href: "https://github.com/AryaSumant9045" },
+      { label: "GitHub", href: "https://github.com/AryeSumant9045" },
       { label: "Overview", href: "#projects" },
     ],
   },
@@ -270,8 +270,8 @@ export const socials = [
   },
   {
     label: "GitHub",
-    value: "github.com/AryaSumant9045",
-    href: "https://github.com/AryaSumant9045",
+    value: "github.com/AryeSumant9045",
+    href: "https://github.com/AryeSumant9045",
   },
   {
     label: "LinkedIn",
