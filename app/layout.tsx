@@ -19,15 +19,15 @@ const siteUrl = "https://aryasumant9045.vercel.app";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Arya Sumant | IIT Guwahati — AI & Data Science",
-    template: "%s | Arya Sumant",
+    default: "Arye Sumant | IIT Guwahati — AI & Data Science",
+    template: "%s | Arye Sumant",
   },
   description:
-    "Official portfolio of Arya Sumant, Data Science and Artificial Intelligence student at IIT Guwahati. Explore projects in Generative AI, RAG, machine learning, deep learning, robotics, and full-stack development.",
+    "Official portfolio of Arye Sumant, Data Science and Artificial Intelligence student at IIT Guwahati. Explore projects in Generative AI, RAG, machine learning, deep learning, robotics, and full-stack development.",
   keywords: [
-    "Arya Sumant",
-    "Arya Sumant IIT Guwahati",
-    "Arya Sumant Portfolio",
+    "Arye Sumant",
+    "Arye Sumant IIT Guwahati",
+    "Arye Sumant Portfolio",
     "IIT Guwahati Data Science and AI",
     "Artificial Intelligence",
     "Machine Learning",
@@ -37,25 +37,25 @@ export const metadata: Metadata = {
     "Deep Learning",
     "Robotics",
   ],
-  authors: [{ name: "Arya Sumant" }],
-  creator: "Arya Sumant",
+  authors: [{ name: "Arye Sumant" }],
+  creator: "Arye Sumant",
   alternates: {
     canonical: siteUrl,
   },
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Arya Sumant | IIT Guwahati — AI & Data Science Portfolio",
+    title: "Arye Sumant | IIT Guwahati — AI & Data Science Portfolio",
     description:
-      "Explore AI, machine learning, RAG, robotics, and full-stack projects by Arya Sumant, a Data Science and AI student at IIT Guwahati.",
-    siteName: "Arya Sumant Portfolio",
+      "Explore AI, machine learning, RAG, robotics, and full-stack projects by Arye Sumant, a Data Science and AI student at IIT Guwahati.",
+    siteName: "Arye Sumant Portfolio",
     locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Arya Sumant | IIT Guwahati — AI & Data Science Portfolio",
+    title: "Arye Sumant | IIT Guwahati — AI & Data Science Portfolio",
     description:
-      "Explore AI, machine learning, RAG, robotics, and full-stack projects by Arya Sumant.",
+      "Explore AI, machine learning, RAG, robotics, and full-stack projects by Arye Sumant.",
   },
   robots: {
     index: true,
