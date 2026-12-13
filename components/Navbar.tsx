@@ -66,11 +66,11 @@ export default function Navbar() {
             onClick={() => setOpen(false)}
           >
             <span className="relative grid h-9 w-9 place-items-center overflow-hidden rounded-[11px] bg-gradient-to-br from-brand to-aqua font-display text-sm font-bold text-[#05050a] shadow-[0_0_24px_-6px_rgba(34,211,238,0.9)]">
-              S
+              A
               <span className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/45 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
             </span>
             <span className="hidden font-display text-[15px] font-semibold tracking-[-0.01em] text-ink sm:block">
-              Sumant Saini
+              Arya Sumant
             </span>
           </a>
 
